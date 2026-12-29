@@ -27,9 +27,6 @@ export function Intro() {
         <a href={`mailto:${site.email}`} className="link">
           Email
         </a>
-        <a href="#contact" className="link">
-          Discord
-        </a>
       </p>
     </section>
   );

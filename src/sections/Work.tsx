@@ -29,10 +29,15 @@ function Featured({ p, eager }: { p: Project; eager: boolean }) {
         <div className="max-w-[36rem]">
           <p>{p.tagline}</p>
           <p className="mt-1 text-sm text-mute">{p.stack.join(" · ")}</p>
-          <p className="mt-3 flex gap-5">
+          <p className="mt-3 flex flex-wrap gap-x-5 gap-y-1">
             <Link to={href} className="link">
               Read more
             </Link>
+            {p.download && (
+              <a href={p.download.href} className="link">
+                {p.download.label}
+              </a>
+            )}
             <a href={p.github} className="link">
               Code on GitHub
             </a>
