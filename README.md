@@ -8,7 +8,7 @@ my personal site. a short intro, screenshots of stuff i've built, and how to rea
 
 - react 19 + typescript + vite
 - react router for the project pages (`/projects/:slug`)
-- tailwind v4. colours are css variables at the top of [src/index.css](src/index.css), theres a dark version too if ur system is on dark mode
+- tailwind v4. colours are css variables at the top of [src/index.css](src/index.css), its always dark, even if ur system is on light mode
 - atkinson hyperlegible next for the font
 
 ## dev
